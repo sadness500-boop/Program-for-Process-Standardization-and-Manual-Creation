@@ -1,0 +1,37 @@
+{
+  "name": "psmc-pc",
+  "productName": "PSMC Manual Creation",
+  "version": "1.5.0",
+  "private": true,
+  "description": "업무표준화·매뉴얼 제작 시스템 — 윈도우 PC 프로그램. Designed & Developed by Rat Rae Choi",
+  "author": "Rat Rae Choi",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "kr.stecbest.psmc.pc",
+    "productName": "PSMC Manual Creation",
+    "copyright": "Designed & Developed by Rat Rae Choi",
+    "directories": { "output": "dist", "buildResources": "build" },
+    "files": ["main.js", "offline.html", "blocked.html", "build/icon.png"],
+    "win": { "target": [{ "target": "nsis", "arch": ["x64"] }], "icon": "build/icon.png" },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "업무표준화·매뉴얼 제작",
+      "uninstallDisplayName": "업무표준화·매뉴얼 제작 시스템",
+      "artifactName": "PSMC-PC-Setup_v${version}.${ext}",
+      "language": "1042",
+      "installerLanguages": ["ko_KR"]
+    }
+  }
+}
