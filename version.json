@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
-  "date": "2026-11-20",
-  "note": "견적 연동·엑셀/PDF 견적서·RFP 불러오기(제안서 제작시스템과 같은 구성) → 업무표준서·업무매뉴얼 반영, 비상대처 매뉴얼 11개 장 수록, 출력 Word·PPT·PDF 3종 정리",
-  "html": "releases/Program-for-Process-Standardization-and-Manual-Creation_v1.5.0.html",
-  "apk": "releases/Program-for-Process-Standardization-and-Manual-Creation_v1.5.0.apk"
+  "version": "1.5.1",
+  "date": "2026-12-25",
+  "note": "안정화 — 15개 프로그램 공통 오류 방어(예기치 않은 오류에도 화면이 멈추지 않고 기록 · 저장공간 가득 참 알림), 공통 상단 버튼 최신화, 통합 로그인 · 인원명부 · 기준정보 연결 보강 · 견적 3종 연동 재점검(업무표준서 Word · PPT · PDF · 사업장 자료 ZIP) · 빌드 안전장치(직접 고친 내용 보호)",
+  "html": "releases/Program-for-Process-Standardization-and-Manual-Creation_v1.5.1.html",
+  "apk": "releases/Program-for-Process-Standardization-and-Manual-Creation_v1.5.1.apk"
 }
